@@ -1,12 +1,9 @@
-Team and repository tags
-========================
+puppet-openstack_extras
+=======================
 
-[![Team and repository tags](https://governance.openstack.org/tc/badges/puppet-openstack_extras.svg)](https://governance.openstack.org/tc/reference/tags/index.html)
+![Repository tags](https://governance.openstack.org/tc/badges/puppet-openstack_extras.svg)
 
 <!-- Change things from this point on -->
-
-openstack_extras
-================
 
 #### Table of Contents
 
